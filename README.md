@@ -1,7 +1,12 @@
-### Hi there 👋
+Computer Vision Engineer with 5+ years of experience in 3D human pose estimation, action recognition, generative human motion and detection, from research (CVPR 2027 submission, WACV, ICRA) to products deployed on factory floors and edge devices for Siemens, Honda, Suzuki and Nissan. Currently working on sensor fusion for autonomous driving at Mercedes-Benz.
 
-I build AI systems at the intersection of computer vision, LLMs, and agentic workflows. Currently a Werkstudent at Mercedes-Benz, turning camera and LiDAR recordings into ML-ready datasets for autonomous driving, and a Research Assistant at Saarland University, where I'm pursuing an MS in Computer Science. My Master thesis at MPI Informatics is on group co-speech gesture synthesis with latent diffusion.
+EXPERIENCE
+• Retrocausal (3.5 yrs): shipped action recognition and markerless 3D motion capture to factory floors with Siemens, Honda, Suzuki and Nissan on NVIDIA Jetson. One pilot became a $150k/year contract. Built the activity-segmentation demo for an SBIR grant from NASA's Human Research Program.
+• Max Planck Institute for Informatics: generating 3D human motion and co-speech gestures with flow matching and diffusion transformers (SMPL-X). Paper under review at CVPR 2027.
+• Mercedes-Benz (nxtAIM): Converting crude sensor data (camera, LiDAR and flexray) recordings into ML-ready datasets for automotive foundation models.
+• CISPA: fine-tuned vision foundation models for deepfake detection on 8×A100 clusters.
+• Products I built and run: LinkInsertion.ai (agentic outreach pipeline with paying customers) and 10 Sentences (language learning platform).
 
-Previously a Computer Vision Working Student at CISPA startup Detesia on deepfake detection, founding engineer at Gordian Robotics working on retail shelf monitoring, a HiWi at MPI Informatics working with diffusion models for gesture generation, a Research Assistant at Zema exploring RAG and AI agents, a Computer Vision Engineer at Retrocausal (Redmond, WA), where I built markerless MoCap that won a $150K/yr contract with Siemens, and action segmentation we piloted with Honda, Suzuki, and Nissan.
+Stack: PyTorch, Transformers, diffusion / flow matching, RAG and multi-agent systems, GCP, AWS, RunPod, Docker, SLURM. B.Eng. in Electronic Engineering, so I'm as comfortable with sensors and embedded hardware as with models.
 
-On the side I ship my own products: 10 Sentences, a German learning platform with 100+ users; Batcheet, a 30K+ node trust graph for referral hiring; LinkInsertion.ai, an agentic outreach tool with paying customers; and SyncMyTime, a time and weather database for remote teams.
+Open to senior ML, computer vision and physical-AI roles in Germany.
