@@ -10,7 +10,7 @@ EXPERIENCE
 
 • CISPA: fine-tuned vision foundation models for deepfake detection on 8×A100 clusters.
 
-• Products I built and run: LinkInsertion.ai (agentic outreach pipeline with paying customers) and 10 Sentences (language learning platform).
+• Products I built and run: LinkInsertion.ai (agentic outreach pipeline with paying customers) and 10 Sentences (language learning platform, 600+ signups, 6 paying customers).
 
 Stack: PyTorch, Transformers, diffusion / flow matching, RAG and multi-agent systems, GCP, AWS, RunPod, Docker, SLURM. B.Eng. in Electronic Engineering, so I'm as comfortable with sensors and embedded hardware as with models.
 
